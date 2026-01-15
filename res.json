@@ -1,0 +1,119 @@
+{
+    "id": 1,
+    "title": "Microservices Architecture Explained",
+    "prompt": "Create a 3-slide presentation about Microservices with architecture diagrams",
+    "slides": [
+        {
+            "id": 1,
+            "title": "Understanding Microservices",
+            "sub_title": "A Modern Approach to Software Development",
+            "layout": 0,
+            "contents": [
+                {
+                    "id": 1,
+                    "text": "What are Microservices?",
+                    "c_type": "h2"
+                },
+                {
+                    "id": 2,
+                    "text": "Microservices are an architectural style that structures an application as a collection of loosely coupled, independently deployable services.",
+                    "c_type": "p"
+                },
+                {
+                    "id": 3,
+                    "text": "Each service focuses on a single business capability (e.g., user management, product catalog, payment processing).",
+                    "c_type": "li"
+                },
+                {
+                    "id": 4,
+                    "text": "Services communicate through lightweight mechanisms, such as HTTP/REST APIs or asynchronous message queues.",
+                    "c_type": "li"
+                },
+                {
+                    "id": 5,
+                    "text": "Teams can develop, deploy, and scale services independently, promoting agility and resilience.",
+                    "c_type": "li"
+                }
+            ],
+            "images": []
+        },
+        {
+            "id": 2,
+            "title": "From Monolith to Microservices",
+            "sub_title": "The Architectural Shift",
+            "layout": 0,
+            "contents": [
+                {
+                    "id": 6,
+                    "text": "The Monolithic Challenge",
+                    "c_type": "h2"
+                },
+                {
+                    "id": 7,
+                    "text": "Traditional monolithic applications are built as a single, tightly coupled unit. As they grow, they become complex, difficult to scale specific parts, and can slow down development.",
+                    "c_type": "p"
+                },
+                {
+                    "id": 8,
+                    "text": "The Microservices Solution",
+                    "c_type": "h2"
+                },
+                {
+                    "id": 9,
+                    "text": "Decomposing the monolith into smaller, autonomous services allows for greater flexibility, independent scaling of components, and faster innovation cycles.",
+                    "c_type": "p"
+                }
+            ],
+            "images": [
+                {
+                    "id": 1,
+                    "name": "Monolith vs Microservices Diagram",
+                    "html": "<div style='display: flex; justify-content: space-around; align-items: flex-start; margin-top: 30px;'><div style='text-align: center; padding: 20px; border: 2px solid #ccc; background-color: #f0f0f0; width: 300px; box-shadow: 2px 2px 5px rgba(0,0,0,0.1);'><h3 style='margin-top: 0; color: #333;'>Monolithic Application</h3><div style='background-color: #e0e0e0; border: 1px solid #aaa; padding: 15px; margin: 10px 0; border-radius: 5px;'>UI Layer</div><div style='background-color: #c0c0c0; border: 1px solid #aaa; padding: 15px; margin: 10px 0; border-radius: 5px;'>Business Logic</div><div style='background-color: #a0a0a0; border: 1px solid #aaa; padding: 15px; margin: 10px 0; border-radius: 5px;'>Data Access Layer</div><div style='background-color: #808080; border: 1px solid #aaa; padding: 15px; margin: 10px 0; border-radius: 5px;'>Single Database</div></div><div style='display: flex; flex-direction: column; justify-content: center; align-items: center; margin: 0 30px;'><div style='font-size: 40px; color: #666;'>&#8594;</div><div style='font-size: 16px; color: #666; margin-top: 10px; font-weight: bold;'>Decomposition</div></div><div style='text-align: center; padding: 20px; border: 2px solid #ccc; background-color: #f0f0f0; width: 450px; box-shadow: 2px 2px 5px rgba(0,0,0,0.1);'><h3 style='margin-top: 0; color: #333;'>Microservices Application</h3><div style='background-color: #e2e6ea; border: 1px solid #6c757d; padding: 8px; font-size: 0.9em; margin-bottom: 15px; border-radius: 5px; box-shadow: 1px 1px 3px rgba(0,0,0,0.05);'>Client Applications</div><div style='display: flex; justify-content: space-around; flex-wrap: wrap; margin-bottom: 15px;'><div style='background-color: #d4edda; border: 1px solid #28a745; padding: 10px; margin: 5px; width: 120px; text-align: center; font-size: 0.9em; border-radius: 5px; box-shadow: 1px 1px 3px rgba(0,0,0,0.05);'>Service A<div style='font-size: 0.8em; color: #555;'>DB A</div></div><div style='background-color: #ffeeba; border: 1px solid #ffc107; padding: 10px; margin: 5px; width: 120px; text-align: center; font-size: 0.9em; border-radius: 5px; box-shadow: 1px 1px 3px rgba(0,0,0,0.05);'>Service B<div style='font-size: 0.8em; color: #555;'>DB B</div></div><div style='background-color: #f8d7da; border: 1px solid #dc3545; padding: 10px; margin: 5px; width: 120px; text-align: center; font-size: 0.9em; border-radius: 5px; box-shadow: 1px 1px 3px rgba(0,0,0,0.05);'>Service C<div style='font-size: 0.8em; color: #555;'>DB C</div></div><div style='background-color: #d1ecf1; border: 1px solid #17a2b8; padding: 10px; margin: 5px; width: 120px; text-align: center; font-size: 0.9em; border-radius: 5px; box-shadow: 1px 1px 3px rgba(0,0,0,0.05);'>Service D<div style='font-size: 0.8em; color: #555;'>DB D</div></div></div><div style='margin-top: 15px; background-color: #e2e6ea; border: 1px solid #6c757d; padding: 8px; font-size: 0.9em; border-radius: 5px; box-shadow: 1px 1px 3px rgba(0,0,0,0.05);'>API Gateway</div></div></div>",
+                    "style": "normal"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Key Components of Microservices Architecture",
+            "sub_title": "Interacting for Scalability and Resilience",
+            "layout": 0,
+            "contents": [
+                {
+                    "id": 10,
+                    "text": "Essential Elements",
+                    "c_type": "h2"
+                },
+                {
+                    "id": 11,
+                    "text": "API Gateway: A single entry point for all client requests, routing them to appropriate backend services.",
+                    "c_type": "li"
+                },
+                {
+                    "id": 12,
+                    "text": "Service Discovery: Mechanisms for services to register themselves and for other services to locate them dynamically.",
+                    "c_type": "li"
+                },
+                {
+                    "id": 13,
+                    "text": "Individual Services: Small, autonomous units, often with their own dedicated database to ensure independence.",
+                    "c_type": "li"
+                },
+                {
+                    "id": 14,
+                    "text": "Message Queue/Bus: Enables asynchronous communication between services, improving overall system resilience and decoupling.",
+                    "c_type": "li"
+                }
+            ],
+            "images": [
+                {
+                    "id": 2,
+                    "name": "Microservices Detailed Architecture Diagram",
+                    "html": "<div style='display: flex; flex-direction: column; align-items: center; margin-top: 30px;'><div style='background-color: #d1ecf1; border: 1px solid #17a2b8; padding: 10px 20px; margin-bottom: 20px; text-align: center; width: 250px; border-radius: 5px; box-shadow: 2px 2px 5px rgba(0,0,0,0.1);'>Client Applications</div><div style='font-size: 24px; color: #666; margin-bottom: 10px;'>&#8595;</div><div style='background-color: #e2e6ea; border: 1px solid #6c757d; padding: 15px 30px; margin-bottom: 20px; text-align: center; width: 300px; border-radius: 5px; box-shadow: 2px 2px 5px rgba(0,0,0,0.1);'>API Gateway</div><div style='font-size: 24px; color: #666; margin-bottom: 10px;'>&#8595;</div><div style='display: flex; justify-content: center; gap: 30px; margin-bottom: 20px;'><div style='background-color: #d4edda; border: 1px solid #28a745; padding: 15px; text-align: center; width: 150px; border-radius: 5px; box-shadow: 2px 2px 5px rgba(0,0,0,0.1);'>Service A<div style='font-size: 0.8em; color: #555; margin-top: 5px;'>DB A</div></div><div style='background-color: #ffeeba; border: 1px solid #ffc107; padding: 15px; text-align: center; width: 150px; border-radius: 5px; box-shadow: 2px 2px 5px rgba(0,0,0,0.1);'>Service B<div style='font-size: 0.8em; color: #555; margin-top: 5px;'>DB B</div></div><div style='background-color: #f8d7da; border: 1px solid #dc3545; padding: 15px; text-align: center; width: 150px; border-radius: 5px; box-shadow: 2px 2px 5px rgba(0,0,0,0.1);'>Service C<div style='font-size: 0.8em; color: #555; margin-top: 5px;'>DB C</div></div></div><div style='font-size: 24px; color: #666; margin-bottom: 10px;'>&#8593; &#8595;</div><div style='background-color: #e0e0e0; border: 1px solid #aaa; padding: 10px 20px; text-align: center; width: 350px; border-radius: 5px; box-shadow: 2px 2px 5px rgba(0,0,0,0.1);'>Message Queue / Bus</div></div>",
+                    "style": "normal"
+                }
+            ]
+        }
+    ],
+    "created_at": "2026-01-15T09:50:39.275175Z"
+}
